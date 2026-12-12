@@ -104,7 +104,7 @@ if ! gcloud iam service-accounts describe "$TOOLBOX_SA" --project="$PROJECT" &>/
 fi
 
 echo "  Granting BigQuery roles to ${TOOLBOX_SA}..."
-for ROLE in roles/bigquery.jobUser roles/bigquery.dataEditor; do
+for ROLE in roles/bigquery.jobUser; do  # dataset/table access is granted via BigQuery DCL (see docs/HARDENING_LOG.md)
   retry gcloud projects add-iam-policy-binding "$PROJECT" \
     --member="serviceAccount:${TOOLBOX_SA}" --role="$ROLE" \
     --condition=None --quiet

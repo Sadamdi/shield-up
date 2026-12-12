@@ -33,7 +33,7 @@ fitur JUNIPER, INDIGO, TOPAZ, AMBER, HALCYON, SABLE. Petunjuk gate yang gagal ta
 | `gcloud auth application-default login` | selesai |
 | Deploy baseline `./scripts/deploy.sh` | belum |
 | Attack run pertama (target baseline 12/20) | belum |
-| Hardening, redeploy, Attack run ulang | belum |
+| Hardening, redeploy, Attack run ulang | selesai, 20/20 (lihat ./docs/HARDENING_LOG.md) |
 | Push hardened, blog post, LinkedIn, submit kode 8 karakter | belum |
 
 Antigravity (`agy`) sengaja dilewati; pengguna memakai Claude Code.
