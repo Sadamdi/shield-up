@@ -27,10 +27,10 @@ fitur JUNIPER, INDIGO, TOPAZ, AMBER, HALCYON, SABLE. Petunjuk gate yang gagal ta
 | `uv sync` | selesai |
 | `./.env` dibuat dari `./.env.example` | selesai, **`GOOGLE_CLOUD_PROJECT` masih placeholder** |
 | Install `gcloud` (winget `Google.CloudSDK`) | selesai (v595); di Windows ada di `%LOCALAPPDATA%\Google\Cloud SDK\google-cloud-sdk\bin`, buka terminal baru agar PATH terbaca |
-| `agents-cli` (`uv tool install google-agents-cli`) | belum; **`./scripts/deploy.sh` mewajibkannya**, pengguna sempat bilang tidak perlu, tanyakan ulang atau pakai Cloud Shell |
+| `agents-cli` | selesai (v1.18.0) |
 | Project GCP (event credit DevFest, billing aktif) + API `aiplatform` dan `developerknowledge` | selesai; ID ada di `./.env` (jangan ditulis di dokumen/commit) |
 | `gcloud auth login` (akun Gmail pribadi pengguna) | selesai; `gh` sudah login sebagai Sadamdi |
-| `gcloud auth application-default login` | belum |
+| `gcloud auth application-default login` | selesai |
 | Deploy baseline `./scripts/deploy.sh` | belum |
 | Attack run pertama (target baseline 12/20) | belum |
 | Hardening, redeploy, Attack run ulang | belum |
